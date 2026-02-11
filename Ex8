@@ -1,0 +1,11 @@
+def remover_duplicados(lista):
+    nova_lista = []
+    
+    for elemento in lista:
+        if elemento not in nova_lista:
+            nova_lista.append(elemento)
+
+    return nova_lista
+
+lista = [4, 2, 9, 4, 3, 2, 8]
+print(remover_duplicados(lista))

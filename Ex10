@@ -1,0 +1,15 @@
+def segundo_maior(lista):
+    maior = float('-inf')
+    segundo = float('-inf')
+
+    for num in lista:
+        if num > maior:
+            segundo = maior
+            maior = num
+        elif num > segundo and num != maior:
+            segundo = num
+
+    return segundo
+
+lista = [5, 1, 9, 3, 7]
+print(segundo_maior(lista))

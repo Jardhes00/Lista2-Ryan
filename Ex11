@@ -1,0 +1,14 @@
+def mover_zeros(lista):
+    nova_lista = []
+    zeros = 0
+
+    for num in lista:
+        if num == 0:
+            zeros += 1
+        else:
+            nova_lista.append(num)
+
+    return nova_lista + [0] * zeros
+
+lista = [0, 1, 0, 3, 12]
+print(mover_zeros(lista))
